@@ -11,4 +11,4 @@
     <li>Utilities</li>
 </ul>
 
-<p>You can find documentation for each of these modules in the sidebar to the right</p>
+<p>You can find documentation for each of these modules in the sidebar to the right. Discord also provides autocompletion for slash commands, and all of Pinguino's slash commands have descriptions available from within discord.</p>
