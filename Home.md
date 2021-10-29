@@ -8,6 +8,7 @@
     <li>Moderation</li>
     <li>Fun</li>
     <li>Quotes/Starboard</li>
+    <li>Tags</li>
     <li>Utilities</li>
 </ul>
 
